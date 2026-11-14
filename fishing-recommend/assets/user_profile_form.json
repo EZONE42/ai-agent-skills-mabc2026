@@ -1,0 +1,20 @@
+{
+  "profile": {
+    "age_group": "예: 60대",
+    "skill_level": "초보 | 중급 | 숙련",
+    "has_gear": true,
+    "health_or_mobility_constraint": "예: 없음 / 보행 어려움 / 멀미 있음",
+    "companion": "동행 있음 | 단독"
+  },
+  "available_date": "예: 이번 주말, 2026-09-05",
+  "preferred_species_or_direction": "예: 감성돔 / 입문용·손맛 우선",
+  "region_and_distance": {
+    "departure_point": "출발지 (예: 통영)",
+    "max_distance_km": 50
+  },
+  "trip_style": {
+    "preferred_style": "선상 | 방파제 | 갯바위",
+    "booking_type": "예약형 | 당일 무작정형",
+    "budget_range": "선택 입력"
+  }
+}
