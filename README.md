@@ -1,5 +1,7 @@
 # MABC 2026 AI 스킬 2종
 
+> *Two evidence-first AI agent skills (SKILL.md): a sea-fishing go/no-go advisor and a paper synthesis-condition extractor. No evidence, no claim — unknowns are marked "확인 필요".*
+
 Upstage 주최 **MABC 2026(Making AI Beneficial Challenge)** 예선에 참가하며 만든 AI 에이전트 스킬 두 개입니다.
 두 스킬 모두 같은 원칙으로 설계했습니다. **근거가 없으면 단정하지 않고, 모르는 것은 "확인 필요"로 남깁니다.**
 
